@@ -47,3 +47,6 @@ Cross-platform compatibility — works on Windows, Linux, and macOS, and integra
 🚀 Get Started Today
 
 Discover how easy it is to maintain a fair and stable gameplay environment with EasyCheatDetector.
+
+The repository will be expanded soon.
+
